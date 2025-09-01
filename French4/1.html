@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Routine Quotidienne - French Learning</title>
+    <style>
+        :root {
+            /* Beautiful Color Palette */
+            --primary: hsl(225, 60%, 20%);
+            --primary-light: hsl(225, 60%, 35%);
+            --primary-glow: hsl(225, 80%, 60%);
+            --secondary: hsl(200, 50%, 96%);
+            --accent: hsl(45, 90%, 55%);
+            --accent-light: hsl(45, 90%, 75%);
+            --success: hsl(140, 60%, 50%);
+            --error: hsl(0, 60%, 50%);
+            --text: hsl(225, 20%, 15%);
+            --text-light: hsl(225, 15%, 40%);
+            --background: linear-gradient(135deg, hsl(225, 60%, 98%) 0%, hsl(200, 70%, 96%) 100%);
+            --card-bg: rgba(255, 255, 255, 0.9);
+            --card-shadow: 0 10px 30px -5px rgba(37, 47, 63, 0.1);
+            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            --gradient-accent: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .header-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .header p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 2px solid;
+            transition: var(--transition);
+        }
+
+        .badge-primary {
+            background: var(--gradient-primary);
+            color: white;
+            border-color: transparent;
+        }
+
+        .badge-outline {
+            background: transparent;
+            color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .badge-accent {
+            background: var(--gradient-accent);
+            color: var(--text);
+            border-color: transparent;
+        }
+
+        /* Progress Bar */
+        .progress-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .progress-header {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 12px;
+            background: rgba(37, 47, 63, 0.1);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--gradient-accent);
+            width: 0%;
+            transition: width 0.5s ease;
+            border-radius: 6px;
+        }
+
+        /* Card Styles */
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 40px -10px rgba(37, 47, 63, 0.15);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(37, 47, 63, 0.1);
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* Accordion Styles */
+        .accordion-item {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            margin-bottom: 1rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+        }
+
+        .accordion-trigger {
+            width: 100%;
+            padding: 1.5rem;
+            background: none;
+            border: none;
+            text-align: left;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .accordion-trigger:hover {
+            background: rgba(37, 47, 63, 0.05);
+        }
+
+        .accordion-content {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .accordion-content.expanded {
+            max-height: 1000px;
+            padding: 0 1.5rem 1.5rem;
+        }
+
+        .chevron {
+            transition: transform 0.3s ease;
+        }
+
+        .chevron.rotated {
+            transform: rotate(180deg);
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .grid-2 {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        /* Item Cards */
+        .item-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(37, 47, 63, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .item-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(37, 47, 63, 0.12);
+        }
+
+        .item-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--gradient-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .item-content h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .item-content p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-time {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 20px rgba(37, 47, 63, 0.2);
+        }
+
+        .btn-accent {
+            background: var(--gradient-accent);
+            color: var(--text);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--primary);
+            padding: 0.5rem;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-ghost:hover {
+            background: rgba(37, 47, 63, 0.1);
+        }
+
+        /* Quiz Styles */
+        .quiz-question {
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .quiz-option {
+            padding: 1rem;
+            border: 2px solid rgba(37, 47, 63, 0.2);
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: left;
+        }
+
+        .quiz-option:hover {
+            border-color: var(--primary);
+            background: rgba(37, 47, 63, 0.05);
+        }
+
+        .quiz-option.correct {
+            border-color: var(--success);
+            background: rgba(34, 197, 94, 0.1);
+        }
+
+        .quiz-option.incorrect {
+            border-color: var(--error);
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .quiz-explanation {
+            background: rgba(45, 212, 191, 0.1);
+            border: 1px solid rgba(45, 212, 191, 0.3);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+
+        /* Self Assessment */
+        .star-rating {
+            display: flex;
+            gap: 0.25rem;
+        }
+
+        .star {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+            fill: transparent;
+            stroke: var(--accent);
+            stroke-width: 2;
+            transition: var(--transition);
+        }
+
+        .star.filled {
+            fill: var(--accent);
+        }
+
+        .star:hover {
+            fill: var(--accent);
+            transform: scale(1.1);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .animate-pulse {
+            animation: pulse 2s infinite;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .header h1 {
+                font-size: 2.5rem;
+                flex-direction: column;
+            }
+            
+            .grid-2, .grid-3 {
+                grid-template-columns: 1fr;
+            }
+            
+            .item-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 1rem 1.5rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+            max-width: 300px;
+        }
+
+        .toast.show {
+            transform: translateX(0);
+        }
+
+        .toast.success {
+            border-left: 4px solid var(--success);
+        }
+
+        .toast.error {
+            border-left: 4px solid var(--error);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-card">
+                <h1>
+                    <span>🌅</span>
+                    Ma Routine Quotidienne
+                    <span>🌙</span>
+                </h1>
+                <p>Mon horaire quotidien - Niveau A1</p>
+                <div class="badges">
+                    <span class="badge badge-primary">🇫🇷 Français</span>
+                    <span class="badge badge-outline">📚 Niveau A1</span>
+                    <span class="badge badge-accent">⏰ 45 minutes</span>
+                    <span class="badge badge-outline">👨‍🎓 Interactif</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-card">
+            <div class="progress-header">
+                <span style="font-weight: 600; color: var(--primary); display: flex; align-items: center; gap: 0.5rem;">
+                    🎯 Progrès de la leçon
+                </span>
+                <span id="progress-text" style="font-weight: 700; color: var(--accent);">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- Learning Objectives (Accordion) -->
+        <div class="accordion-item">
+            <button class="accordion-trigger" onclick="toggleAccordion('objectives')">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <span>⭐</span>
+                    <span>Objectifs d'apprentissage / Learning Objectives</span>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Objectifs d apprentissage. Après cette leçon, tu pourras décrire ta routine quotidienne en français, utiliser les verbes pronominaux, dire l heure, et comprendre un horaire simple.');">
+                        🔊
+                    </button>
+                </div>
+                <span id="chevron-objectives" class="chevron">▼</span>
+            </button>
+            <div id="content-objectives" class="accordion-content">
+                <div class="grid grid-2" style="margin-top: 1rem;">
+                    <div class="item-card" onclick="speakText('Décrire ma routine quotidienne')">
+                        <div class="item-icon">🎯</div>
+                        <div class="item-content">
+                            <h3>Décrire ma routine quotidienne</h3>
+                            <p>Describe my daily routine</p>
+                        </div>
+                    </div>
+                    <div class="item-card" onclick="speakText('Dire l heure en français')">
+                        <div class="item-icon">⏰</div>
+                        <div class="item-content">
+                            <h3>Dire l'heure en français</h3>
+                            <p>Tell time in French</p>
+                        </div>
+                    </div>
+                    <div class="item-card" onclick="speakText('Utiliser les verbes pronominaux')">
+                        <div class="item-icon">🪥</div>
+                        <div class="item-content">
+                            <h3>Utiliser les verbes pronominaux</h3>
+                            <p>Use reflexive verbs</p>
+                        </div>
+                    </div>
+                    <div class="item-card" onclick="speakText('Comprendre un horaire simple')">
+                        <div class="item-icon">📝</div>
+                        <div class="item-content">
+                            <h3>Comprendre un horaire simple</h3>
+                            <p>Understand a simple schedule</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Daily Routine Section -->
+        <section class="card">
+            <div class="card-header">
+                <span>🌅</span>
+                <h2 class="card-title">Ma Routine Quotidienne / My Daily Routine</h2>
+            </div>
+            <div class="grid grid-2">
+                <div class="item-card" onclick="speakText('Je me réveille')">
+                    <div class="item-icon">🌅</div>
+                    <div class="item-content">
+                        <h3>Je me réveille</h3>
+                        <p>I wake up</p>
+                        <span class="item-time">7:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je me réveille');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je me douche')">
+                    <div class="item-icon">🚿</div>
+                    <div class="item-content">
+                        <h3>Je me douche</h3>
+                        <p>I take a shower</p>
+                        <span class="item-time">7:15</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je me douche');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je prends le petit-déjeuner')">
+                    <div class="item-icon">☕</div>
+                    <div class="item-content">
+                        <h3>Je prends le petit-déjeuner</h3>
+                        <p>I have breakfast</p>
+                        <span class="item-time">7:30</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je prends le petit-déjeuner');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je me brosse les dents')">
+                    <div class="item-icon">🪥</div>
+                    <div class="item-content">
+                        <h3>Je me brosse les dents</h3>
+                        <p>I brush my teeth</p>
+                        <span class="item-time">7:45</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je me brosse les dents');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je vais à l école')">
+                    <div class="item-icon">🏫</div>
+                    <div class="item-content">
+                        <h3>Je vais à l'école</h3>
+                        <p>I go to school</p>
+                        <span class="item-time">8:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je vais à l école');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je déjeune')">
+                    <div class="item-icon">🍽️</div>
+                    <div class="item-content">
+                        <h3>Je déjeune</h3>
+                        <p>I have lunch</p>
+                        <span class="item-time">12:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je déjeune');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je fais mes devoirs')">
+                    <div class="item-icon">📚</div>
+                    <div class="item-content">
+                        <h3>Je fais mes devoirs</h3>
+                        <p>I do my homework</p>
+                        <span class="item-time">16:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je fais mes devoirs');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je dîne')">
+                    <div class="item-icon">🍽️</div>
+                    <div class="item-content">
+                        <h3>Je dîne</h3>
+                        <p>I have dinner</p>
+                        <span class="item-time">19:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je dîne');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Je me couche')">
+                    <div class="item-icon">🛏️</div>
+                    <div class="item-content">
+                        <h3>Je me couche</h3>
+                        <p>I go to bed</p>
+                        <span class="item-time">21:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je me couche');">🔊</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Time Section -->
+        <section class="card">
+            <div class="card-header">
+                <span>🕐</span>
+                <h2 class="card-title">L'heure en français / Time in French</h2>
+            </div>
+            <div class="grid grid-2">
+                <div class="item-card" onclick="speakText('Il est sept heures')">
+                    <div class="item-icon">🕐</div>
+                    <div class="item-content">
+                        <h3>Il est sept heures</h3>
+                        <p>It's 7 o'clock</p>
+                        <span class="item-time">7:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est sept heures');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Il est sept heures et quart')">
+                    <div class="item-icon">🕐</div>
+                    <div class="item-content">
+                        <h3>Il est sept heures et quart</h3>
+                        <p>It's quarter past 7</p>
+                        <span class="item-time">7:15</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est sept heures et quart');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Il est sept heures et demie')">
+                    <div class="item-icon">🕐</div>
+                    <div class="item-content">
+                        <h3>Il est sept heures et demie</h3>
+                        <p>It's half past 7</p>
+                        <span class="item-time">7:30</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est sept heures et demie');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Il est huit heures moins le quart')">
+                    <div class="item-icon">🕐</div>
+                    <div class="item-content">
+                        <h3>Il est huit heures moins le quart</h3>
+                        <p>It's quarter to 8</p>
+                        <span class="item-time">7:45</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est huit heures moins le quart');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Il est midi')">
+                    <div class="item-icon">🕐</div>
+                    <div class="item-content">
+                        <h3>Il est midi</h3>
+                        <p>It's noon</p>
+                        <span class="item-time">12:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est midi');">🔊</button>
+                </div>
+                <div class="item-card" onclick="speakText('Il est minuit')">
+                    <div class="item-icon">🕐</div>
+                    <div class="item-content">
+                        <h3>Il est minuit</h3>
+                        <p>It's midnight</p>
+                        <span class="item-time">0:00</span>
+                    </div>
+                    <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est minuit');">🔊</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grammar Section -->
+        <section class="card">
+            <div class="card-header">
+                <span>📖</span>
+                <h2 class="card-title">Grammaire / Grammar</h2>
+            </div>
+            
+            <div style="margin-bottom: 2rem;">
+                <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem;">
+                    Les verbes pronominaux
+                </h3>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+                    Les verbes pronominaux utilisent un pronom réfléchi (me, te, se, nous, vous, se)
+                </p>
+                <div class="grid grid-3">
+                    <div class="item-card" onclick="speakText('Je me réveille')">
+                        <div class="item-content">
+                            <h3>Je me réveille</h3>
+                            <p>I wake up (literally: I wake myself)</p>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Je me réveille');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('Tu te douches')">
+                        <div class="item-content">
+                            <h3>Tu te douches</h3>
+                            <p>You shower (yourself)</p>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Tu te douches');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('Il se brosse les dents')">
+                        <div class="item-content">
+                            <h3>Il se brosse les dents</h3>
+                            <p>He brushes his teeth</p>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il se brosse les dents');">🔊</button>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem;">
+                    L'heure en français
+                </h3>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+                    Pour dire l'heure, on utilise 'Il est' + heure
+                </p>
+                <div class="grid grid-3">
+                    <div class="item-card" onclick="speakText('Il est sept heures')">
+                        <div class="item-content">
+                            <h3>Il est sept heures</h3>
+                            <p>It's seven o'clock</p>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est sept heures');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('Il est sept heures et quart')">
+                        <div class="item-content">
+                            <h3>Il est sept heures et quart</h3>
+                            <p>It's quarter past seven</p>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est sept heures et quart');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('Il est sept heures et demie')">
+                        <div class="item-content">
+                            <h3>Il est sept heures et demie</h3>
+                            <p>It's half past seven</p>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('Il est sept heures et demie');">🔊</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vocabulary Section -->
+        <section class="card">
+            <div class="card-header">
+                <span>💖</span>
+                <h2 class="card-title">Vocabulaire / Vocabulary</h2>
+            </div>
+            
+            <div style="margin-bottom: 2rem;">
+                <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span>🔄</span> Verbes
+                </h3>
+                <div class="grid grid-2">
+                    <div class="item-card" onclick="speakText('se réveiller')">
+                        <div class="item-content">
+                            <h3>se réveiller</h3>
+                            <p>to wake up</p>
+                            <small style="color: var(--accent); font-family: monospace;">/sə ʁeveje/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('se réveiller');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('se doucher')">
+                        <div class="item-content">
+                            <h3>se doucher</h3>
+                            <p>to shower</p>
+                            <small style="color: var(--accent); font-family: monospace;">/sə duʃe/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('se doucher');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('se brosser')">
+                        <div class="item-content">
+                            <h3>se brosser</h3>
+                            <p>to brush</p>
+                            <small style="color: var(--accent); font-family: monospace;">/sə bʁɔse/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('se brosser');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('se coucher')">
+                        <div class="item-content">
+                            <h3>se coucher</h3>
+                            <p>to go to bed</p>
+                            <small style="color: var(--accent); font-family: monospace;">/sə kuʃe/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('se coucher');">🔊</button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span>🕐</span> Temps
+                </h3>
+                <div class="grid grid-3">
+                    <div class="item-card" onclick="speakText('le matin')">
+                        <div class="item-content">
+                            <h3>le matin</h3>
+                            <p>morning</p>
+                            <small style="color: var(--accent); font-family: monospace;">/lə matɛ̃/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('le matin');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('l après-midi')">
+                        <div class="item-content">
+                            <h3>l'après-midi</h3>
+                            <p>afternoon</p>
+                            <small style="color: var(--accent); font-family: monospace;">/lapʁɛmidi/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('l après-midi');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('le soir')">
+                        <div class="item-content">
+                            <h3>le soir</h3>
+                            <p>evening</p>
+                            <small style="color: var(--accent); font-family: monospace;">/lə swaʁ/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('le soir');">🔊</button>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span>🍽️</span> Repas
+                </h3>
+                <div class="grid grid-3">
+                    <div class="item-card" onclick="speakText('petit-déjeuner')">
+                        <div class="item-content">
+                            <h3>petit-déjeuner</h3>
+                            <p>breakfast</p>
+                            <small style="color: var(--accent); font-family: monospace;">/pəti deʒøne/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('petit-déjeuner');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('déjeuner')">
+                        <div class="item-content">
+                            <h3>déjeuner</h3>
+                            <p>lunch</p>
+                            <small style="color: var(--accent); font-family: monospace;">/deʒøne/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('déjeuner');">🔊</button>
+                    </div>
+                    <div class="item-card" onclick="speakText('dîner')">
+                        <div class="item-content">
+                            <h3>dîner</h3>
+                            <p>dinner</p>
+                            <small style="color: var(--accent); font-family: monospace;">/dine/</small>
+                        </div>
+                        <button class="btn-ghost" onclick="event.stopPropagation(); speakText('dîner');">🔊</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quiz -->
+        <section class="card">
+            <div class="card-header">
+                <span>🎯</span>
+                <h2 class="card-title">Quiz Interactif / Interactive Quiz</h2>
+            </div>
+            
+            <div id="quiz-container">
+                <!-- Quiz questions will be generated by JavaScript -->
+            </div>
+            
+            <div class="card" style="text-align: center; background: var(--gradient-accent); color: var(--text); margin-top: 2rem;">
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">
+                    Score: <span id="quiz-score">0/5</span> 🏆
+                </h3>
+                <p id="score-message">Répondez aux questions pour voir votre score!</p>
+            </div>
+        </section>
+
+        <!-- Self Assessment -->
+        <section class="card">
+            <div class="card-header">
+                <span>🏆</span>
+                <h2 class="card-title">Auto-évaluation / Self-Assessment</h2>
+            </div>
+            
+            <div class="grid grid-2">
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="font-weight: 600; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <span>👂</span> Écoute / Listening
+                    </label>
+                    <div class="star-rating" data-category="listening">
+                        <svg class="star" onclick="rateSelf('listening', 1)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('listening', 2)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('listening', 3)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('listening', 4)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('listening', 5)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="font-weight: 600; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <span>🗣️</span> Expression / Speaking
+                    </label>
+                    <div class="star-rating" data-category="speaking">
+                        <svg class="star" onclick="rateSelf('speaking', 1)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('speaking', 2)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('speaking', 3)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('speaking', 4)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('speaking', 5)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="font-weight: 600; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <span>🧠</span> Compréhension / Understanding
+                    </label>
+                    <div class="star-rating" data-category="understanding">
+                        <svg class="star" onclick="rateSelf('understanding', 1)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('understanding', 2)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('understanding', 3)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('understanding', 4)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('understanding', 5)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="font-weight: 600; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <span>💪</span> Confiance / Confidence
+                    </label>
+                    <div class="star-rating" data-category="confidence">
+                        <svg class="star" onclick="rateSelf('confidence', 1)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('confidence', 2)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('confidence', 3)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('confidence', 4)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                        <svg class="star" onclick="rateSelf('confidence', 5)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="assessment-result" class="card" style="text-align: center; background: rgba(45, 212, 191, 0.1); border: 1px solid rgba(45, 212, 191, 0.3); margin-top: 2rem; display: none;">
+                <div style="font-size: 2rem; margin-bottom: 1rem;" id="result-emoji">😊</div>
+                <p style="font-weight: 700; font-size: 1.25rem; margin-bottom: 0.5rem;" id="result-score">Score moyen: 0/5</p>
+                <p id="result-message">Continuez vos efforts!</p>
+            </div>
+        </section>
+
+        <!-- Final Message -->
+        <section class="card" style="text-align: center; background: var(--gradient-accent); color: var(--text);">
+            <div style="font-size: 4rem; margin-bottom: 1rem;">🎉</div>
+            <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 1rem;">
+                Félicitations! / Congratulations!
+            </h3>
+            <p style="font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.8;">
+                Tu as terminé la leçon sur la routine quotidienne!
+            </p>
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn btn-primary" onclick="speakText('Félicitations! Tu as bien travaillé! Tu peux maintenant décrire ta routine quotidienne en français!')">
+                    🔊 Écouter les félicitations
+                </button>
+                <button class="btn btn-outline" onclick="restartLesson()">
+                    🔄 Recommencer la leçon
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div id="toast-content"></div>
+    </div>
+
+    <script>
+        // State management
+        let currentScore = 0;
+        let completedQuestions = new Set();
+        let selfRatings = {
+            listening: 0,
+            speaking: 0,
+            understanding: 0,
+            confidence: 0
+        };
+
+        // Quiz questions
+        const quizQuestions = [
+            {
+                question: "Comment dit-on 'I wake up' en français?",
+                options: ["Je me réveille", "Je me douche", "Je me couche", "Je mange"],
+                correct: 0,
+                audio: "Je me réveille",
+                explanation: "C'est un verbe pronominal. 'Se réveiller' signifie 'to wake up'."
+            },
+            {
+                question: "Que signifie 'petit-déjeuner'?",
+                options: ["Lunch", "Dinner", "Breakfast", "Snack"],
+                correct: 2,
+                audio: "petit-déjeuner",
+                explanation: "Le petit-déjeuner est le premier repas de la journée."
+            },
+            {
+                question: "À quelle heure se réveille-t-on généralement?",
+                options: ["21:00", "12:00", "7:00", "15:00"],
+                correct: 2,
+                audio: "sept heures",
+                explanation: "Sept heures du matin est une heure typique pour se réveiller."
+            },
+            {
+                question: "Quel est le verbe pronominal pour 'to shower'?",
+                options: ["se laver", "se doucher", "se brosser", "se coucher"],
+                correct: 1,
+                audio: "se doucher",
+                explanation: "Se doucher signifie prendre une douche."
+            },
+            {
+                question: "Comment dit-on 'evening' en français?",
+                options: ["le matin", "l'après-midi", "le soir", "la nuit"],
+                correct: 2,
+                audio: "le soir",
+                explanation: "Le soir est la période entre l'après-midi et la nuit."
+            }
+        ];
+
+        // Speech synthesis
+        function speakText(text, lang = 'fr-FR') {
+            try {
+                if (speechSynthesis.speaking) {
+                    speechSynthesis.cancel();
+                }
+
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.lang = lang;
+                    utterance.rate = 0.7;
+                    utterance.pitch = 1.1;
+                    utterance.volume = 0.9;
+                    
+                    const voices = speechSynthesis.getVoices();
+                    const frenchVoice = voices.find(voice => 
+                        voice.lang.startsWith('fr') || voice.name.toLowerCase().includes('french')
+                    );
+                    
+                    if (frenchVoice) {
+                        utterance.voice = frenchVoice;
+                    }
+
+                    speechSynthesis.speak(utterance);
+                } else {
+                    showToast("Audio non disponible", "La synthèse vocale n'est pas supportée sur ce navigateur.", "error");
+                }
+            } catch (error) {
+                console.error('Speech synthesis error:', error);
+                showToast("Erreur audio", "Impossible de lire l'audio.", "error");
+            }
+        }
+
+        // Toast notifications
+        function showToast(title, message, type = "success") {
+            const toast = document.getElementById('toast');
+            const content = document.getElementById('toast-content');
+            
+            content.innerHTML = `
+                <div style="font-weight: 700; margin-bottom: 0.25rem;">${title}</div>
+                <div style="opacity: 0.8;">${message}</div>
+            `;
+            
+            toast.className = `toast ${type} show`;
+            
+            setTimeout(() => {
+                toast.className = `toast ${type}`;
+            }, 3000);
+        }
+
+        // Accordion functionality
+        function toggleAccordion(id) {
+            const content = document.getElementById(`content-${id}`);
+            const chevron = document.getElementById(`chevron-${id}`);
+            
+            content.classList.toggle('expanded');
+            chevron.classList.toggle('rotated');
+        }
+
+        // Progress tracking
+        function updateProgress() {
+            const totalActivities = quizQuestions.length;
+            const completedActivities = completedQuestions.size;
+            const progressPercent = (completedActivities / totalActivities) * 100;
+            
+            document.getElementById('progress-fill').style.width = progressPercent + '%';
+            document.getElementById('progress-text').textContent = Math.round(progressPercent) + '%';
+        }
+
+        // Quiz functionality
+        function generateQuiz() {
+            const container = document.getElementById('quiz-container');
+            
+            quizQuestions.forEach((question, qIndex) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'quiz-question';
+                questionDiv.innerHTML = `
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--primary);">Question ${qIndex + 1}</h3>
+                        <button class="btn-ghost" onclick="speakText('${question.audio}')">🔊</button>
+                    </div>
+                    <p style="font-weight: 600; margin-bottom: 1.5rem; color: var(--text);">${question.question}</p>
+                    <div class="quiz-options">
+                        ${question.options.map((option, oIndex) => `
+                            <div class="quiz-option" onclick="handleQuizAnswer(${qIndex}, ${oIndex})">
+                                <span style="font-weight: 700; margin-right: 0.5rem;">${String.fromCharCode(65 + oIndex)}.</span>
+                                ${option}
+                            </div>
+                        `).join('')}
+                    </div>
+                    <div id="explanation-${qIndex}" class="quiz-explanation" style="display: none;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                            <span>✅</span>
+                            <span style="font-weight: 600;">Bonne réponse: ${question.options[question.correct]}</span>
+                        </div>
+                        <p style="opacity: 0.8;">${question.explanation}</p>
+                    </div>
+                `;
+                container.appendChild(questionDiv);
+            });
+        }
+
+        function handleQuizAnswer(questionIndex, selectedAnswer) {
+            if (completedQuestions.has(questionIndex)) return;
+            
+            const question = quizQuestions[questionIndex];
+            const isCorrect = selectedAnswer === question.correct;
+            const options = document.querySelectorAll(`.quiz-question:nth-child(${questionIndex + 1}) .quiz-option`);
+            
+            // Mark the selected option
+            options[selectedAnswer].classList.add(isCorrect ? 'correct' : 'incorrect');
+            
+            // Show correct answer if wrong
+            if (!isCorrect) {
+                options[question.correct].classList.add('correct');
+            }
+            
+            // Disable all options for this question
+            options.forEach(option => {
+                option.style.pointerEvents = 'none';
+            });
+            
+            // Show explanation
+            document.getElementById(`explanation-${questionIndex}`).style.display = 'block';
+            
+            // Update score
+            if (isCorrect) {
+                currentScore++;
+                showToast("Bravo! 🎉", "Bonne réponse!", "success");
+                speakText("Bravo! Bonne réponse!");
+            } else {
+                showToast("Essaie encore! 💪", "Ce n'est pas la bonne réponse.", "error");
+                speakText("Essaie encore!");
+            }
+            
+            completedQuestions.add(questionIndex);
+            updateQuizScore();
+            updateProgress();
+        }
+
+        function updateQuizScore() {
+            document.getElementById('quiz-score').textContent = `${currentScore}/${quizQuestions.length}`;
+            const scoreMessage = document.getElementById('score-message');
+            
+            if (currentScore === quizQuestions.length) {
+                scoreMessage.textContent = "Parfait! Tu es un champion!";
+            } else if (currentScore >= quizQuestions.length * 0.8) {
+                scoreMessage.textContent = "Excellent travail!";
+            } else if (currentScore >= quizQuestions.length * 0.6) {
+                scoreMessage.textContent = "Bon travail! Continue!";
+            } else if (completedQuestions.size === quizQuestions.length) {
+                scoreMessage.textContent = "Continue à pratiquer!";
+            }
+        }
+
+        // Self assessment
+        function rateSelf(category, rating) {
+            selfRatings[category] = rating;
+            
+            // Update stars
+            const stars = document.querySelectorAll(`[data-category="${category}"] .star`);
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.add('filled');
+                } else {
+                    star.classList.remove('filled');
+                }
+            });
+            
+            updateAssessmentResult();
+        }
+
+        function updateAssessmentResult() {
+            const ratings = Object.values(selfRatings);
+            const hasRatings = ratings.some(r => r > 0);
+            
+            if (!hasRatings) return;
+            
+            const average = ratings.reduce((a, b) => a + b, 0) / ratings.length;
+            const resultDiv = document.getElementById('assessment-result');
+            const emoji = document.getElementById('result-emoji');
+            const score = document.getElementById('result-score');
+            const message = document.getElementById('result-message');
+            
+            resultDiv.style.display = 'block';
+            score.textContent = `Score moyen: ${average.toFixed(1)}/5`;
+            
+            if (average >= 4) {
+                emoji.textContent = '🌟';
+                message.textContent = 'Excellent travail! Tu maîtrises bien cette leçon!';
+            } else if (average >= 3) {
+                emoji.textContent = '😊';
+                message.textContent = 'Bon travail! Continue à pratiquer!';
+            } else {
+                emoji.textContent = '💪';
+                message.textContent = 'Continue tes efforts! La pratique mène à la perfection!';
+            }
+        }
+
+        // Restart lesson
+        function restartLesson() {
+            currentScore = 0;
+            completedQuestions.clear();
+            selfRatings = { listening: 0, speaking: 0, understanding: 0, confidence: 0 };
+            
+            // Reset quiz
+            document.getElementById('quiz-container').innerHTML = '';
+            generateQuiz();
+            
+            // Reset self assessment
+            document.querySelectorAll('.star').forEach(star => star.classList.remove('filled'));
+            document.getElementById('assessment-result').style.display = 'none';
+            
+            updateQuizScore();
+            updateProgress();
+            
+            showToast("Leçon réinitialisée! 🔄", "Tu peux recommencer la leçon.", "success");
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            generateQuiz();
+            
+            // Load voices for speech synthesis
+            if ('speechSynthesis' in window) {
+                speechSynthesis.onvoiceschanged = function() {
+                    // Voices loaded
+                };
+            }
+        });
+    </script>
+</body>
+</html>
